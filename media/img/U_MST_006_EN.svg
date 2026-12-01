@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="image-title image-description" xml:lang="en">
+<title id="image-title">Cavity formation and release</title>
+<desc id="image-description">Membrane above a cavity etched into the wafer, and an anchored beam released above a removed sacrificial layer.</desc>
+<defs>
+<marker id="ink-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#172533"/></marker>
+<marker id="ink-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#172533"/></marker>
+<marker id="teal-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#08776e"/></marker>
+<marker id="teal-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#08776e"/></marker>
+<marker id="orange-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#ac4e16"/></marker>
+<marker id="orange-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#ac4e16"/></marker>
+<marker id="slate-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#566779"/></marker>
+<marker id="slate-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#566779"/></marker>
+</defs>
+<g font-family="system-ui, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="960" height="560" fill="#fff"/>
+<text x="44" y="61" font-size="37" font-weight="700" text-anchor="start" fill="#172533">Cavity formation and release</text>
+<line x1="44" y1="89" x2="916" y2="89" stroke="#c7d0d9" stroke-width="1.4" stroke-linecap="round"/>
+<text x="250" y="144" font-size="25" font-weight="650" text-anchor="middle" fill="#172533">Bulk micromachining</text>
+<text x="711" y="144" font-size="25" font-weight="650" text-anchor="middle" fill="#172533">Surface micromachining</text>
+<path d="M59 265H441V409H344L302 290H193L149 409H59z" fill="#d8e1e8" stroke="#172533" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="179" y="253" width="137" height="37" fill="#d1efe8" stroke="#172533" stroke-width="1.8"/>
+<text x="248" y="218" font-size="23" font-weight="400" text-anchor="middle" fill="#08776e">Membrane</text>
+<line x1="249" y1="227" x2="249" y2="250" stroke="#08776e" stroke-width="2" marker-end="url(#teal-end)"/>
+<text x="248" y="377" font-size="21" font-weight="400" text-anchor="middle" fill="#172533">Cavity</text>
+<rect x="520" y="351" width="382" height="58" fill="#d8e1e8" stroke="#172533" stroke-width="1.8"/>
+<path d="M546 265H872V288H592V351H546z" fill="#d1efe8" stroke="#172533" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="597" y="298" width="273" height="49" fill="none" stroke="#ac4e16" stroke-width="1.6"/>
+<path d="M597 298H870V347H597Z" fill="#fff" stroke="#ac4e16" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="726" y="217" font-size="21" font-weight="400" text-anchor="middle" fill="#08776e">Released beam</text>
+<line x1="681" y1="226" x2="681" y2="260" stroke="#08776e" stroke-width="2" marker-end="url(#teal-end)"/>
+<text x="569" y="246" font-size="18" font-weight="400" text-anchor="middle" fill="#172533">Anchor</text>
+<text x="734" y="329" font-size="19" font-weight="400" text-anchor="middle" fill="#ac4e16">Removed sacrificial layer</text>
+<line x1="44" y1="472" x2="916" y2="472" stroke="#c7d0d9" stroke-width="1" stroke-linecap="round"/>
+<text x="48" y="512" font-size="20" font-weight="400" text-anchor="start" fill="#566779">The cavity on the left is in the wafer. The release gap on the right is above it.</text>
+</g>
+</svg>

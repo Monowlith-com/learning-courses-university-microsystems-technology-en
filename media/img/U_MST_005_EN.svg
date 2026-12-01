@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="image-title image-description" xml:lang="en">
+<title id="image-title">Film growth and deposition</title>
+<desc id="image-description">Two cross-sections: thermally grown oxide above and below the original silicon surface, and a PVD film above it.</desc>
+<defs>
+<marker id="ink-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#172533"/></marker>
+<marker id="ink-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#172533"/></marker>
+<marker id="teal-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#08776e"/></marker>
+<marker id="teal-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#08776e"/></marker>
+<marker id="orange-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#ac4e16"/></marker>
+<marker id="orange-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#ac4e16"/></marker>
+<marker id="slate-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#566779"/></marker>
+<marker id="slate-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#566779"/></marker>
+</defs>
+<g font-family="system-ui, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="960" height="560" fill="#fff"/>
+<text x="44" y="61" font-size="37" font-weight="700" text-anchor="start" fill="#172533">Film growth and deposition</text>
+<line x1="44" y1="89" x2="916" y2="89" stroke="#c7d0d9" stroke-width="1.4" stroke-linecap="round"/>
+<text x="249" y="144" font-size="25" font-weight="650" text-anchor="middle" fill="#172533">Thermal oxidation</text>
+<rect x="58" y="290" width="382" height="124" fill="#d8e1e8" stroke="#172533" stroke-width="1.8"/>
+<line x1="58" y1="290" x2="440" y2="290" stroke="#566779" stroke-width="1" stroke-dasharray="5 5" stroke-linecap="round"/>
+<text x="711" y="144" font-size="25" font-weight="650" text-anchor="middle" fill="#172533">PVD film deposition</text>
+<rect x="520" y="290" width="382" height="124" fill="#d8e1e8" stroke="#172533" stroke-width="1.8"/>
+<line x1="520" y1="290" x2="902" y2="290" stroke="#566779" stroke-width="1" stroke-dasharray="5 5" stroke-linecap="round"/>
+<rect x="58" y="246" width="382" height="78" fill="#f8dfce" stroke="#172533" stroke-width="1.8"/>
+<rect x="520" y="246" width="382" height="44" fill="#d1efe8" stroke="#172533" stroke-width="1.8"/>
+<text x="249" y="278" font-size="22" font-weight="600" text-anchor="middle" fill="#172533">Grown SiO₂</text>
+<text x="711" y="275" font-size="22" font-weight="600" text-anchor="middle" fill="#172533">Deposited film</text>
+<line x1="57" y1="290" x2="443" y2="290" stroke="#ac4e16" stroke-width="1.6" stroke-dasharray="7 6" stroke-linecap="round"/>
+<line x1="519" y1="290" x2="902" y2="290" stroke="#08776e" stroke-width="1.4" stroke-dasharray="7 6" stroke-linecap="round"/>
+<text x="249" y="376" font-size="23" font-weight="600" text-anchor="middle" fill="#172533">Si</text>
+<text x="711" y="376" font-size="23" font-weight="600" text-anchor="middle" fill="#172533">Substrate</text>
+<text x="480" y="452" font-size="20" font-weight="400" text-anchor="middle" fill="#566779">Dashed line: original substrate surface</text>
+<line x1="44" y1="472" x2="916" y2="472" stroke="#c7d0d9" stroke-width="1" stroke-linecap="round"/>
+<text x="48" y="512" font-size="20" font-weight="400" text-anchor="start" fill="#566779">Oxidation consumes silicon. The PVD film shown here adds material.</text>
+</g>
+</svg>

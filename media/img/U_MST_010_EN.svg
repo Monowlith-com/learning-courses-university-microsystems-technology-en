@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="image-title image-description" xml:lang="en">
+<title id="image-title">Differential capacitive sensing</title>
+<desc id="image-description">Proof mass between two fixed electrodes. Rightward displacement narrows the gap on the right and enlarges the gap on the left.</desc>
+<defs>
+<marker id="ink-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#172533"/></marker>
+<marker id="ink-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#172533"/></marker>
+<marker id="teal-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#08776e"/></marker>
+<marker id="teal-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#08776e"/></marker>
+<marker id="orange-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#ac4e16"/></marker>
+<marker id="orange-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#ac4e16"/></marker>
+<marker id="slate-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#566779"/></marker>
+<marker id="slate-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#566779"/></marker>
+</defs>
+<g font-family="system-ui, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="960" height="560" fill="#fff"/>
+<text x="44" y="61" font-size="37" font-weight="700" text-anchor="start" fill="#172533">Differential capacitive sensing</text>
+<line x1="44" y1="89" x2="916" y2="89" stroke="#c7d0d9" stroke-width="1.4" stroke-linecap="round"/>
+<rect x="157" y="235" width="35" height="142" fill="#d8e1e8" stroke="#172533" stroke-width="1.8"/>
+<rect x="765" y="235" width="35" height="142" fill="#d8e1e8" stroke="#172533" stroke-width="1.8"/>
+<path d="M399 218H559V392H399Z" fill="#fff" stroke="#566779" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<rect x="456" y="218" width="160" height="174" fill="#d1efe8" stroke="#08776e" stroke-width="1.8"/>
+<text x="536" y="297" font-size="22" font-weight="650" text-anchor="middle" fill="#08776e">Moving</text>
+<text x="536" y="324" font-size="22" font-weight="650" text-anchor="middle" fill="#08776e">proof mass</text>
+<line x1="483" y1="202" x2="536" y2="202" stroke="#08776e" stroke-width="2.5" marker-end="url(#teal-end)"/>
+<text x="508" y="186" font-size="22" font-weight="400" text-anchor="middle" fill="#08776e">x &gt; 0</text>
+<line x1="195" y1="326" x2="452" y2="326" stroke="#172533" stroke-width="2" marker-start="url(#ink-both)" marker-end="url(#ink-both)"/>
+<line x1="619" y1="326" x2="761" y2="326" stroke="#172533" stroke-width="2" marker-start="url(#ink-both)" marker-end="url(#ink-both)"/>
+<text x="325" y="311" font-size="23" font-weight="400" text-anchor="middle" fill="#172533">g₀ + x</text>
+<text x="691" y="311" font-size="23" font-weight="400" text-anchor="middle" fill="#172533">g₀ − x</text>
+<text x="325" y="359" font-size="25" font-weight="650" text-anchor="middle" fill="#172533">C−</text>
+<text x="691" y="359" font-size="25" font-weight="650" text-anchor="middle" fill="#172533">C+</text>
+<text x="174" y="413" font-size="19" font-weight="400" text-anchor="middle" fill="#566779">Fixed electrode</text>
+<text x="782" y="413" font-size="19" font-weight="400" text-anchor="middle" fill="#566779">Fixed electrode</text>
+<line x1="44" y1="472" x2="916" y2="472" stroke="#c7d0d9" stroke-width="1" stroke-linecap="round"/>
+<text x="48" y="512" font-size="20" font-weight="400" text-anchor="start" fill="#566779">Closer to the right-hand electrode: C+ increases and C− decreases.</text>
+</g>
+</svg>

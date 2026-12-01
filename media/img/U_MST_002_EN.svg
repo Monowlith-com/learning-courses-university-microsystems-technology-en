@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="image-title image-description" xml:lang="en">
+<title id="image-title">SOI wafer layer stack</title>
+<desc id="image-description">Cross-section of the silicon device layer, buried silicon dioxide and silicon handle wafer.</desc>
+<defs>
+<marker id="ink-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#172533"/></marker>
+<marker id="ink-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#172533"/></marker>
+<marker id="teal-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#08776e"/></marker>
+<marker id="teal-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#08776e"/></marker>
+<marker id="orange-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#ac4e16"/></marker>
+<marker id="orange-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#ac4e16"/></marker>
+<marker id="slate-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#566779"/></marker>
+<marker id="slate-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#566779"/></marker>
+</defs>
+<g font-family="system-ui, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="960" height="560" fill="#fff"/>
+<text x="44" y="61" font-size="37" font-weight="700" text-anchor="start" fill="#172533">SOI wafer layer stack</text>
+<line x1="44" y1="89" x2="916" y2="89" stroke="#c7d0d9" stroke-width="1.4" stroke-linecap="round"/>
+<rect x="78" y="198" width="505" height="56" fill="#d1efe8" stroke="#172533" stroke-width="1.8"/>
+<rect x="78" y="254" width="505" height="30" fill="#f8dfce" stroke="#172533" stroke-width="1.8"/>
+<rect x="78" y="284" width="505" height="134" fill="#d8e1e8" stroke="#172533" stroke-width="1.8"/>
+<text x="98" y="222" font-size="18" font-weight="650" text-anchor="start" fill="#08776e">Top side</text>
+<line x1="583" y1="229" x2="622" y2="229" stroke="#566779" stroke-width="2" stroke-linecap="round"/>
+<circle cx="622" cy="229" r="3" fill="#566779"/>
+<text x="635" y="224" font-size="21" font-weight="650" text-anchor="start" fill="#172533">Silicon device layer</text>
+<text x="635" y="242" font-size="16" font-weight="400" text-anchor="start" fill="#566779">Microstructure formation</text>
+<line x1="583" y1="270" x2="622" y2="270" stroke="#566779" stroke-width="2" stroke-linecap="round"/>
+<circle cx="622" cy="270" r="3" fill="#566779"/>
+<text x="635" y="265" font-size="21" font-weight="650" text-anchor="start" fill="#172533">Buried oxide (BOX)</text>
+<text x="635" y="283" font-size="16" font-weight="400" text-anchor="start" fill="#566779">Intermediate SiO₂ layer</text>
+<line x1="583" y1="351" x2="622" y2="351" stroke="#566779" stroke-width="2" stroke-linecap="round"/>
+<circle cx="622" cy="351" r="3" fill="#566779"/>
+<text x="635" y="346" font-size="21" font-weight="650" text-anchor="start" fill="#172533">Silicon handle wafer</text>
+<text x="635" y="364" font-size="16" font-weight="400" text-anchor="start" fill="#566779">Mechanical support</text>
+<line x1="44" y1="472" x2="916" y2="472" stroke="#c7d0d9" stroke-width="1" stroke-linecap="round"/>
+<text x="48" y="512" font-size="20" font-weight="400" text-anchor="start" fill="#566779">SOI stands for silicon on insulator. Layer thicknesses are schematic.</text>
+</g>
+</svg>

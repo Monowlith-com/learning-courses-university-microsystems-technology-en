@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" xml:lang="en" role="img" aria-labelledby="graphic-title graphic-description" font-family="DejaVu Sans, Arial, sans-serif">
+<title id="graphic-title">Microchannels in series</title>
+<desc id="graphic-description">A volumetric flow Q passes through two resistances. Pressure falls from p₀ to p₁ to p₂. The graph gives the combined resistance the largest slope.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="54" y="54" font-size="33" fill="#182631" font-weight="700" text-anchor="start">Microchannels in series</text>
+<text x="54" y="84" font-size="19" fill="#536671" font-weight="400" text-anchor="start">Pressure drop and hydraulic resistance</text>
+<line x1="54" y1="104" x2="906" y2="104" stroke="#b9c5c8" stroke-width="1.3" stroke-linecap="round"/>
+<rect x="54" y="143" width="403" height="335" rx="8" fill="#ffffff" stroke="#b9c5c8" stroke-width="1.5"/>
+<rect x="483" y="143" width="423" height="335" rx="8" fill="#ffffff" stroke="#b9c5c8" stroke-width="1.5"/>
+<text x="78" y="181" font-size="22" fill="#182631" font-weight="700" text-anchor="start">Hydraulic equivalent circuit</text>
+<text x="507" y="181" font-size="20" fill="#182631" font-weight="700" text-anchor="start">Laminar-flow characteristics</text>
+<line x1="122" y1="226" x2="395" y2="226" stroke="#1a7666" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M 385.19 230.98 L 395 226 L 385.19 221.02" fill="none" stroke="#1a7666" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="255" y="214" font-size="22" fill="#1a7666" font-weight="700" text-anchor="middle">Q</text>
+<line x1="91" y1="320" x2="135" y2="320" stroke="#182631" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="214" y1="320" x2="297" y2="320" stroke="#182631" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="376" y1="320" x2="420" y2="320" stroke="#182631" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="135" y="290" width="79" height="60" rx="4" fill="#cce5ee" stroke="#136e94" stroke-width="2"/>
+<text x="174.5" y="327" font-size="26" fill="#136e94" font-weight="700" text-anchor="middle">R₁</text>
+<rect x="297" y="290" width="79" height="60" rx="4" fill="#cce5ee" stroke="#136e94" stroke-width="2"/>
+<text x="336.5" y="327" font-size="26" fill="#136e94" font-weight="700" text-anchor="middle">R₂</text>
+<circle cx="91" cy="320" r="5" fill="#182631" stroke="none" stroke-width="2"/>
+<text x="91" y="371" font-size="21" fill="#182631" font-weight="600" text-anchor="middle">p₀</text>
+<circle cx="254" cy="320" r="5" fill="#182631" stroke="none" stroke-width="2"/>
+<text x="254" y="371" font-size="21" fill="#182631" font-weight="600" text-anchor="middle">p₁</text>
+<circle cx="420" cy="320" r="5" fill="#182631" stroke="none" stroke-width="2"/>
+<text x="420" y="371" font-size="21" fill="#182631" font-weight="600" text-anchor="middle">p₂</text>
+<text x="79" y="439" font-size="22" fill="#182631" font-weight="600" text-anchor="start">p₀ − p₂ = (R₁ + R₂)Q</text>
+<line x1="540" y1="422" x2="870" y2="422" stroke="#304654" stroke-width="2" stroke-linecap="round"/>
+<path d="M 861.98 426.08 L 870 422 L 861.98 417.92" fill="none" stroke="#304654" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="540" y1="422" x2="540" y2="215" stroke="#304654" stroke-width="2" stroke-linecap="round"/>
+<path d="M 544.08 223.02 L 540 215 L 535.92 223.02" fill="none" stroke="#304654" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="858" y="450" font-size="19" fill="#304654" font-weight="400" text-anchor="start">Q</text>
+<text x="508" y="221" font-size="19" fill="#304654" font-weight="400" text-anchor="start">Δp</text>
+<line x1="540" y1="422" x2="750" y2="232" stroke="#182631" stroke-width="3" stroke-linecap="round"/>
+<text x="759" y="237" font-size="19" fill="#182631" font-weight="700" text-anchor="start">R₁ + R₂</text>
+<line x1="540" y1="422" x2="792" y2="283" stroke="#136e94" stroke-width="3" stroke-linecap="round"/>
+<text x="801" y="288" font-size="19" fill="#136e94" font-weight="700" text-anchor="start">R₁</text>
+<line x1="540" y1="422" x2="821" y2="349" stroke="#1a7666" stroke-width="3" stroke-linecap="round"/>
+<text x="830" y="354" font-size="19" fill="#1a7666" font-weight="700" text-anchor="start">R₂</text>
+<line x1="54" y1="529" x2="906" y2="529" stroke="#b9c5c8" stroke-width="1" stroke-linecap="round"/>
+<text x="54" y="566" font-size="19" fill="#536671" font-weight="400" text-anchor="start">Slope Δp/Q = R. The lines illustrate the case R₁ &gt; R₂.</text>
+</svg>

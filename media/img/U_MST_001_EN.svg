@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="image-title image-description" xml:lang="en">
+<title id="image-title">Surface area and volume</title>
+<desc id="image-description">Cube of edge length L, surface area 6L² and volume L³.</desc>
+<defs>
+<marker id="ink-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#172533"/></marker>
+<marker id="ink-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#172533"/></marker>
+<marker id="teal-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#08776e"/></marker>
+<marker id="teal-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#08776e"/></marker>
+<marker id="orange-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#ac4e16"/></marker>
+<marker id="orange-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#ac4e16"/></marker>
+<marker id="slate-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#566779"/></marker>
+<marker id="slate-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#566779"/></marker>
+</defs>
+<g font-family="system-ui, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="960" height="560" fill="#fff"/>
+<text x="44" y="61" font-size="37" font-weight="700" text-anchor="start" fill="#172533">Surface area and volume</text>
+<line x1="44" y1="89" x2="916" y2="89" stroke="#c7d0d9" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M145 247l60 -61h142l-60 61z" fill="#d1efe8" stroke="#172533" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M287 247l60 -61v142l-60 61z" fill="#a9d8d0" stroke="#172533" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="145" y="247" width="142" height="142" fill="#edf8f5" stroke="#172533" stroke-width="1.8"/>
+<line x1="146" y1="421" x2="286" y2="421" stroke="#08776e" stroke-width="2" marker-start="url(#teal-both)" marker-end="url(#teal-both)"/>
+<line x1="145" y1="394" x2="145" y2="433" stroke="#566779" stroke-width="1" stroke-linecap="round"/>
+<line x1="287" y1="394" x2="287" y2="433" stroke="#566779" stroke-width="1" stroke-linecap="round"/>
+<text x="216" y="454" font-size="24" font-weight="700" text-anchor="middle" fill="#08776e">L</text>
+<rect x="466" y="152" width="388" height="72" fill="#fff" stroke="#c7d0d9" stroke-width="1.4" rx="6"/>
+<rect x="466" y="241" width="388" height="72" fill="#fff" stroke="#c7d0d9" stroke-width="1.4" rx="6"/>
+<rect x="466" y="330" width="388" height="72" fill="#fff" stroke="#c7d0d9" stroke-width="1.4" rx="6"/>
+<text x="491" y="196" font-size="23" font-weight="400" text-anchor="start" fill="#172533">Surface area</text>
+<text x="827" y="196" font-size="29" font-weight="650" text-anchor="end" fill="#08776e">A = 6L²</text>
+<text x="491" y="285" font-size="23" font-weight="400" text-anchor="start" fill="#172533">Volume</text>
+<text x="827" y="285" font-size="29" font-weight="650" text-anchor="end" fill="#08776e">V = L³</text>
+<text x="491" y="374" font-size="23" font-weight="400" text-anchor="start" fill="#172533">Ratio</text>
+<text x="827" y="374" font-size="29" font-weight="650" text-anchor="end" fill="#08776e">A/V = 6/L</text>
+<line x1="44" y1="472" x2="916" y2="472" stroke="#c7d0d9" stroke-width="1" stroke-linecap="round"/>
+<text x="48" y="512" font-size="20" font-weight="400" text-anchor="start" fill="#566779">Half the edge length doubles the surface area per unit volume.</text>
+</g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" xml:lang="en" role="img" aria-labelledby="graphic-title graphic-description" font-family="DejaVu Sans, Arial, sans-serif">
+<title id="graphic-title">Wafer-level packaging</title>
+<desc id="graphic-description">A cap and bond ring enclose a cavity. An insulated feedthrough in the substrate connects a conductor inside the cavity to the outer contact.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="54" y="54" font-size="33" fill="#182631" font-weight="700" text-anchor="start">Wafer-level packaging</text>
+<text x="54" y="84" font-size="19" fill="#536671" font-weight="400" text-anchor="start">Schematic cross-section of a capped MEMS die</text>
+<line x1="54" y1="104" x2="906" y2="104" stroke="#b9c5c8" stroke-width="1.3" stroke-linecap="round"/>
+<path d="M 163 365 V 180 H 761 V 365 H 684 V 235 H 240 V 365 Z" fill="#e9eeee" stroke="#182631" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="153" y="379" width="619" height="89" rx="4" fill="#cce5ee" stroke="#136e94" stroke-width="2.5"/>
+<rect x="162" y="363" width="76" height="16" rx="0" fill="#9a491b" stroke="#9a491b" stroke-width="1"/>
+<rect x="685" y="363" width="76" height="16" rx="0" fill="#9a491b" stroke="#9a491b" stroke-width="1"/>
+<rect x="462" y="364" width="34" height="16" rx="0" fill="#1a7666" stroke="#1a7666" stroke-width="1"/>
+<rect x="398" y="342" width="162" height="13" rx="0" fill="#cde8df" stroke="#1a7666" stroke-width="1"/>
+<rect x="340" y="365" width="43" height="16" rx="0" fill="#6d4c86" stroke="#6d4c86" stroke-width="1"/>
+<rect x="318" y="378" width="25" height="92" rx="0" fill="#ffffff" stroke="#6d4c86" stroke-width="1.5"/>
+<rect x="327" y="378" width="8" height="94" rx="0" fill="#6d4c86" stroke="none" stroke-width="2"/>
+<line x1="331" y1="373" x2="358" y2="373" stroke="#6d4c86" stroke-width="6" stroke-linecap="round"/>
+<rect x="308" y="469" width="47" height="11" rx="0" fill="#6d4c86" stroke="#6d4c86" stroke-width="1"/>
+<text x="455" y="163" font-size="20" fill="#182631" font-weight="700" text-anchor="middle">Cap</text>
+<text x="477" y="265" font-size="23" fill="#304654" font-weight="700" text-anchor="middle">Cavity</text>
+<text x="476" y="319" font-size="17" fill="#1a7666" font-weight="700" text-anchor="middle">Moving structure</text>
+<line x1="478" y1="324" x2="478" y2="344" stroke="#1a7666" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="478" cy="344" r="3" fill="#1a7666" stroke="none" stroke-width="2"/>
+<text x="786" y="369" font-size="17" fill="#9a491b" font-weight="700" text-anchor="start">Bond ring</text>
+<line x1="778" y1="365" x2="759" y2="372" stroke="#9a491b" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="759" cy="372" r="3" fill="#9a491b" stroke="none" stroke-width="2"/>
+<text x="783" y="431" font-size="17" fill="#136e94" font-weight="700" text-anchor="start">Substrate</text>
+<line x1="776" y1="426" x2="749" y2="422" stroke="#136e94" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="749" cy="422" r="3" fill="#136e94" stroke="none" stroke-width="2"/>
+<text x="73" y="481" font-size="17" fill="#6d4c86" font-weight="700" text-anchor="start">Insulated feedthrough</text>
+<line x1="289" y1="474" x2="327" y2="428" stroke="#6d4c86" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="327" cy="428" r="3" fill="#6d4c86" stroke="none" stroke-width="2"/>
+<text x="413" y="494" font-size="18" fill="#6d4c86" font-weight="700" text-anchor="start">Outer contact</text>
+<line x1="403" y1="488" x2="347" y2="475" stroke="#6d4c86" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="347" cy="475" r="3" fill="#6d4c86" stroke="none" stroke-width="2"/>
+<line x1="54" y1="529" x2="906" y2="529" stroke="#b9c5c8" stroke-width="1" stroke-linecap="round"/>
+<text x="54" y="566" font-size="19" fill="#536671" font-weight="400" text-anchor="start">The ring is visible on both sides of the section. Drawing not to scale.</text>
+</svg>

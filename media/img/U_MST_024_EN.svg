@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" xml:lang="en" role="img" aria-labelledby="graphic-title graphic-description" font-family="DejaVu Sans, Arial, sans-serif">
+<title id="graphic-title">MEMS pressure sensor signal chain</title>
+<desc id="graphic-description">Four blocks connect pressure input, diaphragm, capacitive readout and calibration. A reference measures the input, and an electrical test point precedes calibration.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="54" y="54" font-size="33" fill="#182631" font-weight="700" text-anchor="start">MEMS pressure sensor signal chain</text>
+<text x="54" y="84" font-size="19" fill="#536671" font-weight="400" text-anchor="start">From differential pressure to calibrated output</text>
+<line x1="54" y1="104" x2="906" y2="104" stroke="#b9c5c8" stroke-width="1.3" stroke-linecap="round"/>
+<rect x="54" y="212" width="180" height="157" rx="7" fill="#cde8df" stroke="#1a7666" stroke-width="1.8"/>
+<text x="144" y="265" font-size="19" fill="#1a7666" font-weight="700" text-anchor="middle">Pressure input</text>
+<text x="144" y="314" font-size="30" fill="#1a7666" font-weight="700" text-anchor="middle">Δp</text>
+<text x="144" y="346" font-size="15" fill="#304654" font-weight="600" text-anchor="middle">Pressure difference</text>
+<rect x="278" y="212" width="180" height="157" rx="7" fill="#cce5ee" stroke="#136e94" stroke-width="1.8"/>
+<text x="368" y="265" font-size="19" fill="#136e94" font-weight="700" text-anchor="middle">Diaphragm</text>
+<text x="368" y="314" font-size="30" fill="#136e94" font-weight="700" text-anchor="middle">x</text>
+<text x="368" y="346" font-size="15" fill="#304654" font-weight="600" text-anchor="middle">Deflection</text>
+<rect x="502" y="212" width="180" height="157" rx="7" fill="#e4dbec" stroke="#6d4c86" stroke-width="1.8"/>
+<text x="592" y="265" font-size="19" fill="#6d4c86" font-weight="700" text-anchor="middle">Readout</text>
+<text x="592" y="314" font-size="30" fill="#6d4c86" font-weight="700" text-anchor="middle">u</text>
+<text x="592" y="346" font-size="15" fill="#304654" font-weight="600" text-anchor="middle">ΔC to voltage</text>
+<rect x="726" y="212" width="180" height="157" rx="7" fill="#f3dcc9" stroke="#9a491b" stroke-width="1.8"/>
+<text x="816" y="265" font-size="19" fill="#9a491b" font-weight="700" text-anchor="middle">Calibration</text>
+<text x="816" y="314" font-size="30" fill="#9a491b" font-weight="700" text-anchor="middle">p̂</text>
+<text x="816" y="346" font-size="15" fill="#304654" font-weight="600" text-anchor="middle">Pressure estimate</text>
+<line x1="240" y1="297" x2="272" y2="297" stroke="#182631" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M 264.87 300.62 L 272 297 L 264.87 293.38" fill="none" stroke="#182631" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="464" y1="297" x2="496" y2="297" stroke="#182631" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M 488.87 300.62 L 496 297 L 488.87 293.38" fill="none" stroke="#182631" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="688" y1="297" x2="720" y2="297" stroke="#182631" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M 712.87 300.62 L 720 297 L 712.87 293.38" fill="none" stroke="#182631" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="256" y="283" font-size="16" fill="#1a7666" font-weight="700" text-anchor="middle">Δp</text>
+<text x="480" y="283" font-size="16" fill="#136e94" font-weight="700" text-anchor="middle">ΔC</text>
+<text x="704" y="283" font-size="17" fill="#6d4c86" font-weight="700" text-anchor="middle">u</text>
+<rect x="53" y="428" width="238" height="57" rx="5" fill="#ffffff" stroke="#1a7666" stroke-width="1.8"/>
+<text x="172" y="464" font-size="19" fill="#1a7666" font-weight="700" text-anchor="middle">Pressure reference</text>
+<line x1="143" y1="373" x2="143" y2="422" stroke="#1a7666" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M 138.47 413.08 L 143 422 L 147.53 413.08" fill="none" stroke="#1a7666" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="557" y="428" width="294" height="57" rx="5" fill="#ffffff" stroke="#6d4c86" stroke-width="1.8"/>
+<text x="704" y="464" font-size="19" fill="#6d4c86" font-weight="700" text-anchor="middle">Electrical test point</text>
+<circle cx="704" cy="297" r="4.6" fill="#6d4c86" stroke="none" stroke-width="2"/>
+<line x1="704" y1="303" x2="704" y2="421" stroke="#6d4c86" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M 699.47 412.08 L 704 421 L 708.53 412.08" fill="none" stroke="#6d4c86" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="66" y="167" font-size="19" fill="#1a7666" font-weight="700" text-anchor="start">Physical input</text>
+<text x="744" y="167" font-size="19" fill="#9a491b" font-weight="700" text-anchor="start">Calibrated value</text>
+<line x1="54" y1="529" x2="906" y2="529" stroke="#b9c5c8" stroke-width="1" stroke-linecap="round"/>
+<text x="54" y="566" font-size="19" fill="#536671" font-weight="400" text-anchor="start">ΔC is the capacitance difference. Calibration maps voltage to pressure.</text>
+</svg>

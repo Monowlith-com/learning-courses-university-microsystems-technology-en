@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="image-title image-description" xml:lang="en">
+<title id="image-title">Clamped pressure diaphragm</title>
+<desc id="image-description">Side section of a diaphragm clamped at both ends and bowed downward under a positive pressure difference.</desc>
+<defs>
+<marker id="ink-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#172533"/></marker>
+<marker id="ink-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#172533"/></marker>
+<marker id="teal-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#08776e"/></marker>
+<marker id="teal-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#08776e"/></marker>
+<marker id="orange-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#ac4e16"/></marker>
+<marker id="orange-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#ac4e16"/></marker>
+<marker id="slate-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#566779"/></marker>
+<marker id="slate-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#566779"/></marker>
+</defs>
+<g font-family="system-ui, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="960" height="560" fill="#fff"/>
+<text x="44" y="61" font-size="37" font-weight="700" text-anchor="start" fill="#172533">Clamped pressure diaphragm</text>
+<line x1="44" y1="89" x2="916" y2="89" stroke="#c7d0d9" stroke-width="1.4" stroke-linecap="round"/>
+<rect x="72" y="277" width="144" height="123" fill="#d8e1e8" stroke="#172533" stroke-width="1.8"/>
+<rect x="744" y="277" width="144" height="123" fill="#d8e1e8" stroke="#172533" stroke-width="1.8"/>
+<path d="M216 270C308 270 345 351 480 351S652 270 744 270L744 283C653 283 610 364 480 364S306 283 216 283Z" fill="#d1efe8" stroke="#08776e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="216" y1="276" x2="744" y2="276" stroke="#566779" stroke-width="1.5" stroke-dasharray="6 5" stroke-linecap="round"/>
+<line x1="283" y1="190" x2="283" y2="249" stroke="#ac4e16" stroke-width="2.4" marker-end="url(#orange-end)"/>
+<line x1="362" y1="190" x2="362" y2="249" stroke="#ac4e16" stroke-width="2.4" marker-end="url(#orange-end)"/>
+<line x1="441" y1="190" x2="441" y2="249" stroke="#ac4e16" stroke-width="2.4" marker-end="url(#orange-end)"/>
+<line x1="520" y1="190" x2="520" y2="249" stroke="#ac4e16" stroke-width="2.4" marker-end="url(#orange-end)"/>
+<line x1="599" y1="190" x2="599" y2="249" stroke="#ac4e16" stroke-width="2.4" marker-end="url(#orange-end)"/>
+<line x1="678" y1="190" x2="678" y2="249" stroke="#ac4e16" stroke-width="2.4" marker-end="url(#orange-end)"/>
+<text x="480" y="171" font-size="24" font-weight="650" text-anchor="middle" fill="#ac4e16">Pressure difference Δp &gt; 0</text>
+<line x1="480" y1="281" x2="480" y2="347" stroke="#08776e" stroke-width="2" marker-start="url(#teal-both)" marker-end="url(#teal-both)"/>
+<text x="508" y="320" font-size="25" font-weight="650" text-anchor="start" fill="#08776e">w₀</text>
+<text x="144" y="346" font-size="20" font-weight="400" text-anchor="middle" fill="#172533">Clamp</text>
+<text x="816" y="346" font-size="20" font-weight="400" text-anchor="middle" fill="#172533">Clamp</text>
+<line x1="44" y1="472" x2="916" y2="472" stroke="#c7d0d9" stroke-width="1" stroke-linecap="round"/>
+<text x="48" y="512" font-size="20" font-weight="400" text-anchor="start" fill="#566779">The dashed line shows the unloaded position. w₀ is the center deflection.</text>
+</g>
+</svg>

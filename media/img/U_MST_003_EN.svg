@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="image-title image-description" xml:lang="en">
+<title id="image-title">From requirement to measurement</title>
+<desc id="image-description">Flow from requirement through model, fabrication and measurement, with a feedback path through revision.</desc>
+<defs>
+<marker id="ink-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#172533"/></marker>
+<marker id="ink-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#172533"/></marker>
+<marker id="teal-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#08776e"/></marker>
+<marker id="teal-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#08776e"/></marker>
+<marker id="orange-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#ac4e16"/></marker>
+<marker id="orange-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#ac4e16"/></marker>
+<marker id="slate-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#566779"/></marker>
+<marker id="slate-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#566779"/></marker>
+</defs>
+<g font-family="system-ui, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="960" height="560" fill="#fff"/>
+<text x="44" y="61" font-size="37" font-weight="700" text-anchor="start" fill="#172533">From requirement to measurement</text>
+<line x1="44" y1="89" x2="916" y2="89" stroke="#c7d0d9" stroke-width="1.4" stroke-linecap="round"/>
+<rect x="44" y="169" width="194" height="110" fill="#fff" stroke="#c7d0d9" stroke-width="1.6" rx="8"/>
+<text x="141" y="214" font-size="22" font-weight="650" text-anchor="middle" fill="#172533">Requirement</text>
+<text x="141" y="248" font-size="18" font-weight="400" text-anchor="middle" fill="#566779">Measurement range</text>
+<line x1="242" y1="224" x2="265" y2="224" stroke="#08776e" stroke-width="2" marker-end="url(#teal-end)"/>
+<rect x="270" y="169" width="194" height="110" fill="#fff" stroke="#c7d0d9" stroke-width="1.6" rx="8"/>
+<text x="367" y="214" font-size="22" font-weight="650" text-anchor="middle" fill="#172533">Model</text>
+<text x="367" y="248" font-size="18" font-weight="400" text-anchor="middle" fill="#566779">Sensitivity</text>
+<line x1="468" y1="224" x2="491" y2="224" stroke="#08776e" stroke-width="2" marker-end="url(#teal-end)"/>
+<rect x="496" y="169" width="194" height="110" fill="#fff" stroke="#c7d0d9" stroke-width="1.6" rx="8"/>
+<text x="593" y="214" font-size="22" font-weight="650" text-anchor="middle" fill="#172533">Fabrication</text>
+<text x="593" y="248" font-size="18" font-weight="400" text-anchor="middle" fill="#566779">Process flow</text>
+<line x1="694" y1="224" x2="717" y2="224" stroke="#08776e" stroke-width="2" marker-end="url(#teal-end)"/>
+<rect x="722" y="169" width="194" height="110" fill="#fff" stroke="#c7d0d9" stroke-width="1.6" rx="8"/>
+<text x="819" y="214" font-size="22" font-weight="650" text-anchor="middle" fill="#172533">Measurement</text>
+<text x="819" y="248" font-size="18" font-weight="400" text-anchor="middle" fill="#566779">Calibration curve</text>
+<path d="M819 280V375H560" fill="none" stroke="#08776e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal-end)"/>
+<rect x="354" y="332" width="200" height="88" fill="#fff" stroke="#08776e" stroke-width="2" rx="8"/>
+<text x="454" y="368" font-size="23" font-weight="650" text-anchor="middle" fill="#08776e">Revision</text>
+<text x="454" y="397" font-size="17" font-weight="400" text-anchor="middle" fill="#566779">Investigate deviation</text>
+<path d="M354 375H141V284" fill="none" stroke="#08776e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal-end)"/>
+<line x1="44" y1="472" x2="916" y2="472" stroke="#c7d0d9" stroke-width="1" stroke-linecap="round"/>
+<text x="48" y="512" font-size="20" font-weight="400" text-anchor="start" fill="#566779">Verification question: Does the measured device meet the original requirement?</text>
+</g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" xml:lang="en" role="img" aria-labelledby="graphic-title graphic-description" font-family="DejaVu Sans, Arial, sans-serif">
+<title id="graphic-title">Electrostatic pull-in</title>
+<desc id="graphic-description">An upper plate on springs sits above a fixed electrode. A downward displacement x leaves a gap of g − x. Stability is lost at x = g/3.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="54" y="54" font-size="33" fill="#182631" font-weight="700" text-anchor="start">Electrostatic pull-in</text>
+<text x="54" y="84" font-size="19" fill="#536671" font-weight="400" text-anchor="start">An ideal spring-loaded plate actuator operated at constant voltage</text>
+<line x1="54" y1="104" x2="906" y2="104" stroke="#b9c5c8" stroke-width="1.3" stroke-linecap="round"/>
+<rect x="113" y="151" width="358" height="15" rx="0" fill="#e9eeee" stroke="#182631" stroke-width="1"/>
+<path d="M 190 166 v 16 l -19 8 l 37 13 l -37 13 l 37 13 l -37 13 l 19 8 v 16" fill="none" stroke="#182631" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="190" cy="266" r="4" fill="#182631" stroke="none" stroke-width="2"/>
+<path d="M 389 166 v 16 l -19 8 l 37 13 l -37 13 l 37 13 l -37 13 l 19 8 v 16" fill="none" stroke="#182631" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="389" cy="266" r="4" fill="#182631" stroke="none" stroke-width="2"/>
+<rect x="128" y="266" width="330" height="28" rx="2" fill="#cce5ee" stroke="#136e94" stroke-width="2"/>
+<text x="291" y="286" font-size="18" fill="#136e94" font-weight="600" text-anchor="middle">moving plate</text>
+<rect x="128" y="397" width="330" height="30" rx="2" fill="#f3dcc9" stroke="#9a491b" stroke-width="2"/>
+<text x="291" y="463" font-size="20" fill="#9a491b" font-weight="600" text-anchor="middle">fixed electrode</text>
+<line x1="129" y1="243" x2="457" y2="243" stroke="#b9c5c8" stroke-width="1.8" stroke-dasharray="7 7" stroke-linecap="round"/>
+<text x="289" y="233" font-size="14" fill="#536671" font-weight="400" text-anchor="middle">Rest position (lower edge)</text>
+<line x1="461" y1="243" x2="506" y2="243" stroke="#b9c5c8" stroke-width="1" stroke-dasharray="4 4" stroke-linecap="round"/>
+<line x1="461" y1="294" x2="544" y2="294" stroke="#b9c5c8" stroke-width="1" stroke-dasharray="4 4" stroke-linecap="round"/>
+<line x1="461" y1="397" x2="544" y2="397" stroke="#b9c5c8" stroke-width="1" stroke-dasharray="4 4" stroke-linecap="round"/>
+<line x1="487" y1="243" x2="487" y2="291" stroke="#136e94" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M 482.92 282.98 L 487 291 L 491.08 282.98" fill="none" stroke="#136e94" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="499" y="267" font-size="21" fill="#136e94" font-weight="600" text-anchor="start">x</text>
+<line x1="531" y1="296" x2="531" y2="395" stroke="#536671" stroke-width="1.9" stroke-linecap="round"/>
+<path d="M 527.38 387.87 L 531 395 L 534.62 387.87" fill="none" stroke="#536671" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="531" y1="395" x2="531" y2="296" stroke="#536671" stroke-width="1.9" stroke-linecap="round"/>
+<path d="M 534.62 303.13 L 531 296 L 527.38 303.13" fill="none" stroke="#536671" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="546" y="347" font-size="21" fill="#182631" font-weight="400" text-anchor="start">g − x</text>
+<rect x="616" y="165" width="289" height="298" rx="8" fill="#ffffff" stroke="#b9c5c8" stroke-width="1.5"/>
+<text x="642" y="209" font-size="22" fill="#182631" font-weight="700" text-anchor="start">Static equilibrium</text>
+<text x="642" y="257" font-size="21" fill="#182631" font-weight="400" text-anchor="start">kx = εAV²/[2(g − x)²]</text>
+<line x1="642" y1="284" x2="881" y2="284" stroke="#b9c5c8" stroke-width="1" stroke-linecap="round"/>
+<text x="642" y="326" font-size="22" fill="#182631" font-weight="700" text-anchor="start">Stability threshold</text>
+<text x="642" y="378" font-size="31" fill="#9a491b" font-weight="700" text-anchor="start">x = g/3</text>
+<text x="642" y="418" font-size="18" fill="#536671" font-weight="400" text-anchor="start">Remaining gap 2g/3</text>
+<line x1="54" y1="529" x2="906" y2="529" stroke="#b9c5c8" stroke-width="1" stroke-linecap="round"/>
+<text x="54" y="566" font-size="19" fill="#536671" font-weight="400" text-anchor="start">g: initial gap between the opposing plate surfaces.</text>
+</svg>

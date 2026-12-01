@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="image-title image-description" xml:lang="en">
+<title id="image-title">Wheatstone bridge</title>
+<desc id="image-description">Four-resistor Wheatstone bridge with supply at the top, reference at the bottom, and two output leads at the midpoints.</desc>
+<defs>
+<marker id="ink-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#172533"/></marker>
+<marker id="ink-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#172533"/></marker>
+<marker id="teal-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#08776e"/></marker>
+<marker id="teal-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#08776e"/></marker>
+<marker id="orange-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#ac4e16"/></marker>
+<marker id="orange-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#ac4e16"/></marker>
+<marker id="slate-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#566779"/></marker>
+<marker id="slate-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#566779"/></marker>
+</defs>
+<g font-family="system-ui, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="960" height="560" fill="#fff"/>
+<text x="44" y="61" font-size="37" font-weight="700" text-anchor="start" fill="#172533">Wheatstone bridge</text>
+<line x1="44" y1="89" x2="916" y2="89" stroke="#c7d0d9" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="163" y1="150" x2="768" y2="150" stroke="#172533" stroke-width="2" stroke-linecap="round"/>
+<line x1="163" y1="415" x2="768" y2="415" stroke="#172533" stroke-width="2" stroke-linecap="round"/>
+<line x1="295" y1="150" x2="295" y2="415" stroke="#172533" stroke-width="2" stroke-linecap="round"/>
+<rect x="277" y="190" width="36" height="58" fill="#fff" stroke="#172533" stroke-width="1.8"/>
+<text x="261" y="226" font-size="25" font-weight="650" text-anchor="end" fill="#172533">R₁</text>
+<rect x="277" y="322" width="36" height="58" fill="#fff" stroke="#172533" stroke-width="1.8"/>
+<text x="261" y="358" font-size="25" font-weight="650" text-anchor="end" fill="#172533">R₂</text>
+<circle cx="295" cy="150" r="4.5" fill="#172533"/>
+<circle cx="295" cy="288" r="4.5" fill="#172533"/>
+<circle cx="295" cy="415" r="4.5" fill="#172533"/>
+<line x1="654" y1="150" x2="654" y2="415" stroke="#172533" stroke-width="2" stroke-linecap="round"/>
+<rect x="636" y="190" width="36" height="58" fill="#fff" stroke="#172533" stroke-width="1.8"/>
+<text x="688" y="226" font-size="25" font-weight="650" text-anchor="start" fill="#172533">R₃</text>
+<rect x="636" y="322" width="36" height="58" fill="#fff" stroke="#172533" stroke-width="1.8"/>
+<text x="688" y="358" font-size="25" font-weight="650" text-anchor="start" fill="#172533">R₄</text>
+<circle cx="654" cy="150" r="4.5" fill="#172533"/>
+<circle cx="654" cy="288" r="4.5" fill="#172533"/>
+<circle cx="654" cy="415" r="4.5" fill="#172533"/>
+<line x1="295" y1="288" x2="402" y2="288" stroke="#08776e" stroke-width="2" stroke-linecap="round"/>
+<line x1="547" y1="288" x2="654" y2="288" stroke="#08776e" stroke-width="2" stroke-linecap="round"/>
+<circle cx="402" cy="288" r="5" fill="#fff" stroke="#08776e" stroke-width="1.8"/>
+<circle cx="547" cy="288" r="5" fill="#fff" stroke="#08776e" stroke-width="1.8"/>
+<text x="402" y="274" font-size="23" font-weight="650" text-anchor="middle" fill="#08776e">+</text>
+<text x="547" y="274" font-size="23" font-weight="650" text-anchor="middle" fill="#08776e">−</text>
+<text x="475" y="296" font-size="25" font-weight="650" text-anchor="middle" fill="#08776e">Vout</text>
+<circle cx="163" cy="150" r="5" fill="#fff" stroke="#172533" stroke-width="1.8"/>
+<circle cx="163" cy="415" r="5" fill="#fff" stroke="#172533" stroke-width="1.8"/>
+<text x="144" y="158" font-size="22" font-weight="650" text-anchor="end" fill="#172533">+Vexc</text>
+<text x="144" y="423" font-size="22" font-weight="650" text-anchor="end" fill="#172533">0 V</text>
+<line x1="44" y1="472" x2="916" y2="472" stroke="#c7d0d9" stroke-width="1" stroke-linecap="round"/>
+<text x="48" y="512" font-size="20" font-weight="400" text-anchor="start" fill="#566779">Output = left midpoint voltage minus right midpoint voltage.</text>
+</g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="image-title image-description" xml:lang="en">
+<title id="image-title">Positive-resist photolithography</title>
+<desc id="image-description">Cross-sections of the coated wafer, exposure through a mask and development opening a window in the resist.</desc>
+<defs>
+<marker id="ink-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#172533"/></marker>
+<marker id="ink-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#172533"/></marker>
+<marker id="teal-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#08776e"/></marker>
+<marker id="teal-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#08776e"/></marker>
+<marker id="orange-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#ac4e16"/></marker>
+<marker id="orange-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#ac4e16"/></marker>
+<marker id="slate-end" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#566779"/></marker>
+<marker id="slate-both" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#566779"/></marker>
+</defs>
+<g font-family="system-ui, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="960" height="560" fill="#fff"/>
+<text x="44" y="61" font-size="37" font-weight="700" text-anchor="start" fill="#172533">Positive-resist photolithography</text>
+<line x1="44" y1="89" x2="916" y2="89" stroke="#c7d0d9" stroke-width="1.4" stroke-linecap="round"/>
+<text x="189" y="141" font-size="25" font-weight="650" text-anchor="middle" fill="#172533">Coated wafer</text>
+<rect x="81" y="354" width="216" height="55" fill="#d8e1e8" stroke="#172533" stroke-width="1.8"/>
+<text x="480" y="141" font-size="25" font-weight="650" text-anchor="middle" fill="#172533">Exposure through mask</text>
+<rect x="372" y="354" width="216" height="55" fill="#d8e1e8" stroke="#172533" stroke-width="1.8"/>
+<text x="771" y="141" font-size="25" font-weight="650" text-anchor="middle" fill="#172533">Development</text>
+<rect x="663" y="354" width="216" height="55" fill="#d8e1e8" stroke="#172533" stroke-width="1.8"/>
+<rect x="81" y="321" width="216" height="33" fill="#f8dfce" stroke="#172533" stroke-width="1.8"/>
+<rect x="372" y="321" width="216" height="33" fill="#f8dfce" stroke="#172533" stroke-width="1.8"/>
+<rect x="663" y="321" width="72" height="33" fill="#f8dfce" stroke="#172533" stroke-width="1.8"/>
+<rect x="807" y="321" width="72" height="33" fill="#f8dfce" stroke="#172533" stroke-width="1.8"/>
+<rect x="372" y="233" width="72" height="17" fill="#172533"/>
+<rect x="516" y="233" width="72" height="17" fill="#172533"/>
+<line x1="444" y1="242" x2="516" y2="242" stroke="#c7d0d9" stroke-width="1.5" stroke-dasharray="4 6" stroke-linecap="round"/>
+<line x1="457" y1="193" x2="457" y2="307" stroke="#08776e" stroke-width="2" marker-end="url(#teal-end)"/>
+<line x1="480" y1="193" x2="480" y2="307" stroke="#08776e" stroke-width="2" marker-end="url(#teal-end)"/>
+<line x1="503" y1="193" x2="503" y2="307" stroke="#08776e" stroke-width="2" marker-end="url(#teal-end)"/>
+<rect x="444" y="321" width="72" height="33" fill="#f0b08b" stroke="#172533" stroke-width="1.8"/>
+<line x1="322" y1="367" x2="350" y2="367" stroke="#566779" stroke-width="2" marker-end="url(#slate-end)"/>
+<line x1="612" y1="367" x2="639" y2="367" stroke="#566779" stroke-width="2" marker-end="url(#slate-end)"/>
+<text x="480" y="185" font-size="19" font-weight="650" text-anchor="middle" fill="#08776e">UV light</text>
+<line x1="44" y1="472" x2="916" y2="472" stroke="#c7d0d9" stroke-width="1" stroke-linecap="round"/>
+<text x="48" y="512" font-size="20" font-weight="400" text-anchor="start" fill="#566779">For positive resist, developer removes the sufficiently exposed regions.</text>
+</g>
+</svg>

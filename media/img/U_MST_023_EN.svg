@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" xml:lang="en" role="img" aria-labelledby="graphic-title graphic-description" font-family="DejaVu Sans, Arial, sans-serif">
+<title id="graphic-title">Effect of beam thickness on stiffness</title>
+<desc id="graphic-description">A plot shows the cubic increase of normalized stiffness with normalized thickness. A thickness ratio of 0.95 produces a stiffness ratio of approximately 0.857.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="54" y="54" font-size="33" fill="#182631" font-weight="700" text-anchor="start">Effect of beam thickness on stiffness</text>
+<text x="54" y="84" font-size="19" fill="#536671" font-weight="400" text-anchor="start">Rectangular cross-section at fixed width and length</text>
+<line x1="54" y1="104" x2="906" y2="104" stroke="#b9c5c8" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="154" y1="438" x2="831" y2="438" stroke="#b9c5c8" stroke-width="1" stroke-linecap="round"/>
+<text x="135" y="443" font-size="16" fill="#536671" font-weight="400" text-anchor="end">0.5</text>
+<line x1="154" y1="387.62" x2="831" y2="387.62" stroke="#b9c5c8" stroke-width="1" stroke-linecap="round"/>
+<text x="135" y="392.62" font-size="16" fill="#536671" font-weight="400" text-anchor="end">0.75</text>
+<line x1="154" y1="337.23" x2="831" y2="337.23" stroke="#b9c5c8" stroke-width="1" stroke-linecap="round"/>
+<text x="135" y="342.23" font-size="16" fill="#536671" font-weight="400" text-anchor="end">1</text>
+<line x1="154" y1="286.85" x2="831" y2="286.85" stroke="#b9c5c8" stroke-width="1" stroke-linecap="round"/>
+<text x="135" y="291.85" font-size="16" fill="#536671" font-weight="400" text-anchor="end">1.25</text>
+<line x1="154" y1="236.46" x2="831" y2="236.46" stroke="#b9c5c8" stroke-width="1" stroke-linecap="round"/>
+<text x="135" y="241.46" font-size="16" fill="#536671" font-weight="400" text-anchor="end">1.5</text>
+<line x1="154" y1="186.08" x2="831" y2="186.08" stroke="#b9c5c8" stroke-width="1" stroke-linecap="round"/>
+<text x="135" y="191.08" font-size="16" fill="#536671" font-weight="400" text-anchor="end">1.75</text>
+<line x1="154" y1="438" x2="831" y2="438" stroke="#304654" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="154" y1="438" x2="154" y2="171" stroke="#304654" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="154" y1="438" x2="154" y2="445" stroke="#304654" stroke-width="1.5" stroke-linecap="round"/>
+<text x="154" y="468" font-size="17" fill="#304654" font-weight="400" text-anchor="middle">0.8</text>
+<line x1="323" y1="438" x2="323" y2="445" stroke="#304654" stroke-width="1.5" stroke-linecap="round"/>
+<text x="323" y="468" font-size="17" fill="#304654" font-weight="400" text-anchor="middle">0.9</text>
+<line x1="492" y1="438" x2="492" y2="445" stroke="#304654" stroke-width="1.5" stroke-linecap="round"/>
+<text x="492" y="468" font-size="17" fill="#304654" font-weight="400" text-anchor="middle">1.0</text>
+<line x1="661" y1="438" x2="661" y2="445" stroke="#304654" stroke-width="1.5" stroke-linecap="round"/>
+<text x="661" y="468" font-size="17" fill="#304654" font-weight="400" text-anchor="middle">1.1</text>
+<line x1="830" y1="438" x2="830" y2="445" stroke="#304654" stroke-width="1.5" stroke-linecap="round"/>
+<text x="830" y="468" font-size="17" fill="#304654" font-weight="400" text-anchor="middle">1.2</text>
+<line x1="154" y1="337.23" x2="492" y2="337.23" stroke="#536671" stroke-width="1.6" stroke-dasharray="5 6" stroke-linecap="round"/>
+<line x1="492" y1="337.23" x2="492" y2="438" stroke="#536671" stroke-width="1.6" stroke-dasharray="5 6" stroke-linecap="round"/>
+<path d="M 154 435.58 L 170.9 431.66 L 187.8 427.65 L 204.7 423.53 L 221.6 419.32 L 238.5 415 L 255.4 410.58 L 272.3 406.06 L 289.2 401.43 L 306.1 396.69 L 323 391.85 L 339.9 386.9 L 356.8 381.83 L 373.7 376.66 L 390.6 371.37 L 407.5 365.98 L 424.4 360.46 L 441.3 354.83 L 458.2 349.08 L 475.1 343.22 L 492 337.23 L 508.9 331.12 L 525.8 324.9 L 542.7 318.54 L 559.6 312.07 L 576.5 305.46 L 593.4 298.73 L 610.3 291.88 L 627.2 284.89 L 644.1 277.77 L 661 270.52 L 677.9 263.14 L 694.8 255.62 L 711.7 247.97 L 728.6 240.18 L 745.5 232.25 L 762.4 224.19 L 779.3 215.98 L 796.2 207.64 L 813.1 199.14 L 830 190.51" fill="none" stroke="#136e94" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="407.5" cy="365.98" r="5.2" fill="#9a491b" stroke="#ffffff" stroke-width="1.1"/>
+<circle cx="492" cy="337.23" r="5.2" fill="#182631" stroke="#ffffff" stroke-width="1.1"/>
+<circle cx="576.5" cy="305.46" r="5.2" fill="#9a491b" stroke="#ffffff" stroke-width="1.1"/>
+<text x="151" y="152" font-size="19" fill="#304654" font-weight="700" text-anchor="start">k/k₀</text>
+<text x="493" y="502" font-size="19" fill="#304654" font-weight="700" text-anchor="middle">t/t₀</text>
+<text x="195" y="226" font-size="25" fill="#136e94" font-weight="700" text-anchor="start">k/k₀ = (t/t₀)³</text>
+<text x="226" y="286" font-size="18" fill="#9a491b" font-weight="700" text-anchor="start">−5% thickness → −14.3% stiffness</text>
+<line x1="487" y1="295" x2="402.5" y2="361.98" stroke="#9a491b" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="402.5" cy="361.98" r="3" fill="#9a491b" stroke="none" stroke-width="2"/>
+<text x="596" y="222" font-size="18" fill="#9a491b" font-weight="700" text-anchor="start">+5% → +15.8%</text>
+<line x1="635" y1="233" x2="579.5" y2="302.46" stroke="#9a491b" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="579.5" cy="302.46" r="3" fill="#9a491b" stroke="none" stroke-width="2"/>
+<line x1="54" y1="529" x2="906" y2="529" stroke="#b9c5c8" stroke-width="1" stroke-linecap="round"/>
+<text x="54" y="566" font-size="19" fill="#536671" font-weight="400" text-anchor="start">Nominal values t₀ and k₀. The model assumes linear elastic bending.</text>
+</svg>

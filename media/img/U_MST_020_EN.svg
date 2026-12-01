@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" xml:lang="en" role="img" aria-labelledby="graphic-title graphic-description" font-family="DejaVu Sans, Arial, sans-serif">
+<title id="graphic-title">Step height in a surface profile</title>
+<desc id="graphic-description">A rounded stylus follows a rough surface profile. Mean heights on two plateaus define the step height. The immediate step transition is excluded.</desc>
+<rect x="0" y="0" width="960" height="600" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="54" y="54" font-size="33" fill="#182631" font-weight="700" text-anchor="start">Step height in a surface profile</text>
+<text x="54" y="84" font-size="19" fill="#536671" font-weight="400" text-anchor="start">Profilometry with a finite-radius stylus</text>
+<line x1="54" y1="104" x2="906" y2="104" stroke="#b9c5c8" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="120" y1="470" x2="858" y2="470" stroke="#304654" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M 849.98 474.08 L 858 470 L 849.98 465.92" fill="none" stroke="#304654" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="120" y1="470" x2="120" y2="167" stroke="#304654" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M 124.08 175.02 L 120 167 L 115.92 175.02" fill="none" stroke="#304654" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="837" y="500" font-size="19" fill="#304654" font-weight="400" text-anchor="start">x</text>
+<text x="93" y="169" font-size="19" fill="#304654" font-weight="400" text-anchor="start">z</text>
+<path d="M 150 232 l 15 9 l 20 -10 l 19 8 l 21 -8 l 22 14 l 20 -13 l 16 5 l 21 -8 l 23 10 l 21 -5 l 23 7 l 18 -9 l 22 6 l 17 50 l 14 28 l 22 6 l 24 -9 l 19 10 l 22 -9 l 21 6 l 24 -4 l 17 11 l 24 -10 l 24 6 l 21 -5 l 24 8 l 17 -11 l 16 7 l 24 -3 l 19 10 l 23 -9 v 68 H 150 Z" fill="#cce5ee" stroke="#136e94" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="150" y1="237" x2="774" y2="237" stroke="#536671" stroke-width="1.7" stroke-dasharray="7 6" stroke-linecap="round"/>
+<line x1="454" y1="319" x2="774" y2="319" stroke="#536671" stroke-width="1.7" stroke-dasharray="7 6" stroke-linecap="round"/>
+<line x1="773" y1="239" x2="773" y2="317" stroke="#9a491b" stroke-width="1.9" stroke-linecap="round"/>
+<path d="M 769.38 309.87 L 773 317 L 776.62 309.87" fill="none" stroke="#9a491b" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="773" y1="317" x2="773" y2="239" stroke="#9a491b" stroke-width="1.9" stroke-linecap="round"/>
+<path d="M 776.62 246.13 L 773 239 L 769.38 246.13" fill="none" stroke="#9a491b" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="784" y="285" font-size="22" fill="#9a491b" font-weight="700" text-anchor="start">Δz</text>
+<line x1="385" y1="192" x2="385" y2="445" stroke="#b9c5c8" stroke-width="1.4" stroke-dasharray="5 6" stroke-linecap="round"/>
+<line x1="459" y1="192" x2="459" y2="445" stroke="#b9c5c8" stroke-width="1.4" stroke-dasharray="5 6" stroke-linecap="round"/>
+<text x="466" y="437" font-size="17" fill="#536671" font-weight="400" text-anchor="start">Exclude step edge</text>
+<line x1="540" y1="426" x2="461" y2="423" stroke="#536671" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M 467.36 420.07 L 461 423 L 467.12 426.4" fill="none" stroke="#536671" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 319 143 L 336 206 Q 340 234 350 234 Q 360 234 365 206 L 377 143 Z" fill="#e9eeee" stroke="#182631" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="390" y1="177" x2="482" y2="177" stroke="#1a7666" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M 472.19 181.98 L 482 177 L 472.19 172.02" fill="none" stroke="#1a7666" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="493" y="182" font-size="18" fill="#1a7666" font-weight="700" text-anchor="start">Scan direction</text>
+<text x="162" y="178" font-size="19" fill="#182631" font-weight="700" text-anchor="start">Stylus</text>
+<line x1="263" y1="175" x2="329" y2="183" stroke="#536671" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="329" cy="183" r="3" fill="#536671" stroke="none" stroke-width="2"/>
+<text x="178" y="282" font-size="18" fill="#136e94" font-weight="700" text-anchor="start">Upper plateau</text>
+<text x="551" y="363" font-size="18" fill="#136e94" font-weight="700" text-anchor="start">Lower plateau</text>
+<line x1="54" y1="529" x2="906" y2="529" stroke="#b9c5c8" stroke-width="1" stroke-linecap="round"/>
+<text x="54" y="566" font-size="19" fill="#536671" font-weight="400" text-anchor="start">Estimate both plateaus using comparable, representative profile regions.</text>
+</svg>
