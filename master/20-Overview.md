@@ -1,31 +1,36 @@
 ---
-document_id: "university_microsystems_technology_en:_index"
-series_id: "university_microsystems_technology_en:_index"
+document_id: university_microsystems_technology_en:_index
+series_id: university_microsystems_technology_en:_index
 series_part: 2
-document_version: "1.0.0"
-created: "2026-11-29"
-updated: "2026-11-29"
-title: "Course overview – University · Microsystems Technology"
-author: "Stephan Kühn"
-document_type: "Supporting material"
-project_name: "Learning Courses"
-course: "Microsystems Technology"
-language: "en"
-group: "Supporting material"
-study_level: "University"
-study_role: "Course overview"
-categories: ["Education/Learning Courses", "University/Microsystems Technology"]
-keywords: ["Microsystems Technology", "MEMS", "Course overview – University · Microsystems Technology"]
-website: "https://monowlith.com"
-github: "https://github.com/monowlith-com/learning-courses-university-microsystems-technology-en"
-license: "CC BY-NC-SA 4.0 International"
+document_version: 1.0.1
+created: '2026-11-29'
+updated: '2026-12-03'
+title: Course overview – University · Microsystems Technology
+author: Stephan Kühn
+document_type: Supporting material
+project_name: Learning Courses
+course: Microsystems Technology
+language: en
+group: Supporting material
+study_level: University
+study_role: Course overview
+categories:
+- Education/Learning Courses
+- University/Microsystems Technology
+keywords:
+- Microsystems Technology
+- MEMS
+- Course overview – University · Microsystems Technology
+website: https://monowlith.com
+github: https://github.com/monowlith-com/learning-courses-university-microsystems-technology-en
+license: CC BY-NC-SA 4.0 International
 ---
 
 # Course overview – University · Microsystems Technology {#kurseinstieg}
 
 ## Audience and learning objectives {#S1}
 
-The course is for engineering students and independent learners with a technical background. It assumes SI units, powers, elementary differentiation and integration, introductory mechanics and simple electrical circuits. Eight modules and 24 lessons progress from undergraduate foundations to selected graduate topics. Each lesson has a model, worked example, teaching figure and two exercises with solutions. Allow roughly 50 to 75 hours of independent study.
+The course is for engineering students and independent learners with a technical background. It assumes SI units, powers, elementary differentiation and integration, introductory mechanics and simple electrical circuits. Ten modules and 28 lessons progress from undergraduate foundations to selected graduate topics. Each lesson has a model, worked example, teaching figure and two exercises with solutions. Allow roughly 60 to 85 hours of independent study.
 
 On completion, you can sketch a fabrication sequence, couple mechanical and electrical models quantitatively, and specify a verification method with an error limit. The capstone designs a differential pressure sensor and checks its tolerance margin.
 
@@ -95,6 +100,20 @@ Combine simulation, process variation and project verification.
 - [M8-L2 – Tolerances, yield and design decisions](30-M08-L02.md)
 - [M8-L3 – Pressure sensor capstone](30-M08-L03.md)
 
+
+### M9 – Semiconductor and laboratory foundations
+
+- [M9-L1 – Semiconductor junctions and depletion capacitance](30-M09-L01.md)
+- [M9-L2 – Cleanroom experiment and process characterization](30-M09-L02.md)
+
+### M10 – Measurement and control specializations
+
+- [M10-L1 – Noise spectral density and detection limit](30-M10-L01.md)
+- [M10-L2 – Force rebalance and closed-loop control](30-M10-L02.md)
+
+
 ## Recommended sequence {#S3}
 
 M1–M4 form the recommended core. Follow with M5 for device dynamics, M6 for fluids and other transducers, or M7 for manufacturing and verification. M8 combines the advanced routes in a design project. The [study path](50-Study-Path.md) gives assignments for the three routes. The [sources](60-Sources.md) associate the technical evidence with the lessons.
+
+M9 bridges foundations after M2/M4 and addresses experimental design; M10 expands quantitative noise and control models after M3–M5. Both can be studied before the capstone project.
