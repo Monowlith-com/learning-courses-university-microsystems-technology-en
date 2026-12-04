@@ -2,9 +2,9 @@
 document_id: university_microsystems_technology_en:_index
 series_id: university_microsystems_technology_en:_index
 series_part: 2
-document_version: 1.0.1
+document_version: 1.0.4
 created: '2026-11-29'
-updated: '2026-12-03'
+updated: '2026-12-04'
 title: Course overview – University · Microsystems Technology
 author: Stephan Kühn
 document_type: Supporting material
@@ -30,7 +30,7 @@ license: CC BY-NC-SA 4.0 International
 
 ## Audience and learning objectives {#S1}
 
-The course is for engineering students and independent learners with a technical background. It assumes SI units, powers, elementary differentiation and integration, introductory mechanics and simple electrical circuits. Ten modules and 28 lessons progress from undergraduate foundations to selected graduate topics. Each lesson has a model, worked example, teaching figure and two exercises with solutions. Allow roughly 60 to 85 hours of independent study.
+The course is for engineering students and independent learners with a technical background. It assumes SI units, powers, elementary differentiation and integration, introductory mechanics and simple electrical circuits. Fourteen modules and 36 lessons progress from undergraduate foundations to selected graduate topics. Each lesson has a model, worked example, teaching figure and exercises with solutions. Allow roughly 72 to 103 hours of independent study.
 
 On completion, you can sketch a fabrication sequence, couple mechanical and electrical models quantitatively, and specify a verification method with an error limit. The capstone designs a differential pressure sensor and checks its tolerance margin.
 
@@ -112,8 +112,32 @@ Combine simulation, process variation and project verification.
 - [M10-L2 – Force rebalance and closed-loop control](30-M10-L02.md)
 
 
+### M11 – Thin-film mechanics and system integration
+
+- [M11-L1 – Thin-film residual stress and wafer curvature](30-M11-L01.md)
+- [M11-L2 – CMOS–MEMS co-integration and process compatibility](30-M11-L02.md)
+
+### M12 – Semiconductor devices and readout circuits
+
+- [M12-L1 – MOS capacitor and surface charge](30-M12-L01.md)
+- [M12-L2 – MOSFET characteristics and small-signal model](30-M12-L02.md)
+
+### M13 – CMOS circuits and nanoscale scaling
+
+- [M13-L1 – CMOS inverter, switching energy and power budget](30-M13-L01.md)
+- [M13-L2 – Quantum confinement and limits of classical scaling](30-M13-L02.md)
+
+### M14 – Statistical reliability and life testing
+
+- [M14-L1 – Weibull lifetime and censored failure data](30-M14-L01.md)
+- [M14-L2 – Accelerated life testing and the Arrhenius model](30-M14-L02.md)
+
 ## Recommended sequence {#S3}
 
 M1–M4 form the recommended core. Follow with M5 for device dynamics, M6 for fluids and other transducers, or M7 for manufacturing and verification. M8 combines the advanced routes in a design project. The [study path](50-Study-Path.md) gives assignments for the three routes. The [sources](60-Sources.md) associate the technical evidence with the lessons.
 
 M9 bridges foundations after M2/M4 and addresses experimental design; M10 expands quantitative noise and control models after M3–M5. Both can be studied before the capstone project.
+
+M12 deepens semiconductor foundations after M9; M13 follows M12 and M11, connecting digital circuits with the limits of nanoscale models.
+
+M14 follows M7 and M8 and extends time-dependent reliability analysis before the capstone.
